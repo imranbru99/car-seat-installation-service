@@ -249,5 +249,7 @@ Staff: field installs and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
